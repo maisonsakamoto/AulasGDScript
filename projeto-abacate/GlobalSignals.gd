@@ -1,3 +1,4 @@
 extends Node
 
-signal OnHpUpdate(hp: int)
+signal OnHpUpdatePlayer(hp: int)
+signal OnHpUpdateBoss(hp: int)

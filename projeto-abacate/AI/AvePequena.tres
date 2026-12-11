@@ -37,7 +37,7 @@ method = &"Atack"
 resource_local_to_scene = true
 
 [sub_resource type="BTCooldown" id="BTCooldown_sxxv0"]
-duration = 3.0
+duration = 1.0
 children = [SubResource("BTCallMethod_lovky")]
 resource_local_to_scene = true
 
@@ -59,7 +59,7 @@ method = &"Move"
 resource_local_to_scene = true
 
 [sub_resource type="BTCooldown" id="BTCooldown_20plw"]
-duration = 5.0
+duration = 2.0
 children = [SubResource("BTCallMethod_r7ima")]
 resource_local_to_scene = true
 

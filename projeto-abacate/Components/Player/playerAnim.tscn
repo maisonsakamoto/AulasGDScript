@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bg5mky6y6iest"]
 
 [ext_resource type="Texture2D" uid="uid://cq6fp3cd38d68" path="res://Assets/2D/Characters/Player/sabugo.svg" id="1_t74ix"]
-[ext_resource type="Script" uid="uid://34rt5mm4s471" path="res://Components/Player/player_anim.gd" id="1_u36je"]
+[ext_resource type="Script" path="res://Components/Player/directional_anim.gd" id="1_u36je"]
 [ext_resource type="Texture2D" uid="uid://b8py1woa48c1b" path="res://Assets/2D/Characters/Player/Cartucheira.svg" id="2_2u51e"]
 [ext_resource type="Texture2D" uid="uid://bhvdys4ndivh1" path="res://Assets/2D/Itens/Espingarda.svg" id="2_sjpeo"]
 
@@ -1077,7 +1077,6 @@ blend_point_1/pos = 0.1
 blend_point_1/name = &"2"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_xkdgk"]
-graph_offset = Vector2(-1654.2013, -216.2667)
 nodes/output/position = Vector2(520, 120)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_u36je")
 nodes/Animation/position = Vector2(-880, 120)
@@ -1111,8 +1110,8 @@ joint_data/0/bone_index = 2
 joint_data/0/bone2d_node = NodePath("Hips/LegR_0/LegR_1")
 joint_data/0/rotate_from_joint = false
 joint_data/0/enable_constraint = true
-joint_data/0/constraint_angle_min = 89.78499
-joint_data/0/constraint_angle_max = 319.99994
+joint_data/0/constraint_angle_min = 89.78498
+joint_data/0/constraint_angle_max = 319.9999
 joint_data/0/constraint_angle_invert = true
 joint_data/0/constraint_in_localspace = true
 joint_data/0/editor_draw_gizmo = true
@@ -1120,7 +1119,7 @@ joint_data/1/bone_index = 1
 joint_data/1/bone2d_node = NodePath("Hips/LegR_0")
 joint_data/1/rotate_from_joint = false
 joint_data/1/enable_constraint = true
-joint_data/1/constraint_angle_min = 84.999985
+joint_data/1/constraint_angle_min = 84.99998
 joint_data/1/constraint_angle_max = 294.99994
 joint_data/1/constraint_angle_invert = true
 joint_data/1/constraint_in_localspace = true
@@ -1134,7 +1133,7 @@ joint_data/0/bone_index = 5
 joint_data/0/bone2d_node = NodePath("Hips/LegL_0/LegL_1")
 joint_data/0/rotate_from_joint = false
 joint_data/0/enable_constraint = true
-joint_data/0/constraint_angle_min = -35.136993
+joint_data/0/constraint_angle_min = -35.13699
 joint_data/0/constraint_angle_max = 83.47898
 joint_data/0/constraint_angle_invert = true
 joint_data/0/constraint_in_localspace = true
@@ -1157,7 +1156,7 @@ joint_data/0/bone_index = 11
 joint_data/0/bone2d_node = NodePath("Hips/Chest_1/ArmR_0/ArmR_1")
 joint_data/0/rotate_from_joint = false
 joint_data/0/enable_constraint = true
-joint_data/0/constraint_angle_min = 219.12997
+joint_data/0/constraint_angle_min = 219.12996
 joint_data/0/constraint_angle_max = 360.0
 joint_data/0/constraint_angle_invert = false
 joint_data/0/constraint_in_localspace = true
@@ -1176,7 +1175,7 @@ joint_data/0/bone_index = 14
 joint_data/0/bone2d_node = NodePath("Hips/Chest_1/ArmL_0/ArmL_1")
 joint_data/0/rotate_from_joint = false
 joint_data/0/enable_constraint = true
-joint_data/0/constraint_angle_min = 219.12997
+joint_data/0/constraint_angle_min = 219.12996
 joint_data/0/constraint_angle_max = 360.0
 joint_data/0/constraint_angle_invert = false
 joint_data/0/constraint_in_localspace = true
@@ -1251,7 +1250,7 @@ visible = false
 modification_stack = SubResource("SkeletonModificationStack2D_2hs0m")
 
 [node name="Hips" type="Bone2D" parent="AnimViewport/Animations/Skeleton2D" unique_id=698370194]
-position = Vector2(-13.840118, -137.69916)
+position = Vector2(-13.92598, -137.05518)
 rest = Transform2D(1, 0, 0, 1, -14, -141)
 
 [node name="LegR_0" type="Bone2D" parent="AnimViewport/Animations/Skeleton2D/Hips" unique_id=1656513802]
@@ -1283,7 +1282,7 @@ position = Vector2(-14, 59)
 rest = Transform2D(1, 0, 0, 1, -14, 59)
 
 [node name="Chest_1" type="Bone2D" parent="AnimViewport/Animations/Skeleton2D/Hips" unique_id=1669175263]
-position = Vector2(33.14766, -50.04001)
+position = Vector2(38.123245, -54.564514)
 rest = Transform2D(1, 0, 0, 1, 1, -48)
 
 [node name="Head" type="Bone2D" parent="AnimViewport/Animations/Skeleton2D/Hips/Chest_1" unique_id=2105579860]
@@ -1379,7 +1378,7 @@ polygons = [PackedInt32Array(0, 1, 2, 3)]
 bones = ["Hips", PackedFloat32Array(0, 0, 1, 1), "Hips/LegR_0", PackedFloat32Array(0, 0, 0, 0), "Hips/LegR_0/LegR_1", PackedFloat32Array(0, 0, 0, 0), "Hips/LegR_0/LegR_1/LegR_2", PackedFloat32Array(0, 0, 0, 0), "Hips/LegL_0", PackedFloat32Array(0, 0, 0, 0), "Hips/LegL_0/LegL_1", PackedFloat32Array(0, 0, 0, 0), "Hips/LegL_0/LegL_1/LegL_2", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1", PackedFloat32Array(1, 1, 0, 0), "Hips/Chest_1/Head", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/Head/Head_Tip", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/ArmR_0", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/ArmR_0/ArmR_1", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/ArmR_0/ArmR_1/ArmR_2", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/ArmL_0", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/ArmL_0/ArmL_1", PackedFloat32Array(0, 0, 0, 0), "Hips/Chest_1/ArmL_0/ArmL_1/ArmL_2", PackedFloat32Array(0, 0, 0, 0)]
 
 [node name="Espingarda" type="Sprite2D" parent="AnimViewport/Animations/Sprites" unique_id=1366996182]
-position = Vector2(-59.837784, -154.0951)
+position = Vector2(-60.10428, -149.65015)
 rotation = -0.455241
 texture = ExtResource("2_sjpeo")
 offset = Vector2(62.1472, 27.9312)

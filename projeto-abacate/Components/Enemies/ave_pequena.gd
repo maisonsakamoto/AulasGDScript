@@ -9,10 +9,13 @@ const JUMP_VELOCITY = -400.0
 @export var Static : bool = false
 @export var AtackDistance : float = 1000
 @export var Speed : float = 100.0
-@export var Hp : int = 2
+@export var Hp : int = 10
 
 var movingValue : float
 var movingTimer : float
+
+func _ready() -> void:
+	get_tree().current_scene.ready.connect(func(): GlobalSignals.OnHpUpdateBoss.emit(Hp), CONNECT_ONE_SHOT)
 
 func _physics_process(delta: float) -> void:	
 	if not is_on_floor():
@@ -32,6 +35,7 @@ func _physics_process(delta: float) -> void:
 
 func Damage():
 	Hp -= 1
+	GlobalSignals.OnHpUpdateBoss.emit(Hp)
 	var instance =load("res://Components/Effects/AveImpact.tscn").instantiate()
 	instance.global_position = global_position
 	get_parent().add_child(instance)

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://7n1tpyi6p5kr"]
 
-[ext_resource type="Script" uid="uid://yubo6b6hoqam" path="res://addons/2d_controls_toolkit/SideScrollingControler2D.gd" id="1_a50ic"]
+[ext_resource type="Script" path="res://Components/Player/instant_controller.gd" id="1_a50ic"]
 [ext_resource type="Script" uid="uid://djqo4dgq8jp78" path="res://Components/Player/player.gd" id="1_cyqth"]
 [ext_resource type="PackedScene" uid="uid://bg5mky6y6iest" path="res://Components/Player/playerAnim.tscn" id="2_8qe71"]
 

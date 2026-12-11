@@ -20,7 +20,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if parent:
-		var speed = parent.velocity.x
+		var speed = parent.velocity.x # essa velocidade tem que [color=red]ver[/color]
 		if parent.is_on_floor():
 			var animationSpeed = remap(abs(speed),0.0, 600.0, 0.0, 1.0)
 			animation_tree.set("parameters/Speed/blend_position", animationSpeed)
